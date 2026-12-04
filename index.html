@@ -1,0 +1,44 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="A new space for weight-management information and updates.">
+  <title>Wellspace | Information & updates</title>
+  <link rel="stylesheet" href="styles.css">
+  <script src="app.js" defer></script>
+</head>
+<body>
+  <a class="skip-link" href="#main">Skip to content</a>
+  <header class="header wrap">
+    <a class="brand" href="#">wellspace<span aria-hidden="true">✳</span></a>
+    <nav aria-label="Main navigation"><a href="#about">About</a><a class="nav-cta" href="#signup">Stay in the loop</a></nav>
+  </header>
+  <main id="main">
+    <section class="hero wrap">
+      <div>
+        <p class="eyebrow">A little clarity. A fresh start.</p>
+        <h1>Make room for<br><em>your wellbeing.</em></h1>
+        <p class="intro">A new space for exploring weight management, everyday routines, and the questions that matter to you.</p>
+        <a class="button" href="#about">Get to know us</a>
+      </div>
+      <div class="art" role="img" aria-label="Abstract illustration of a sun rising over green hills"><div class="sun"></div><div class="hill hill-back"></div><div class="hill hill-front"></div><span>One day at a time.</span></div>
+    </section>
+    <section id="about" class="about wrap">
+      <p class="eyebrow">What we're building</p>
+      <div class="about-grid"><h2>Information you can<br>take at your own pace.</h2><div><p>Wellspace is an information website in development. We're preparing a home for thoughtful articles and useful resources on weight management and wellbeing.</p><p>Our first collection is coming soon. Subscribe once signups open to hear when new content is available.</p></div></div>
+    </section>
+    <section id="signup" class="signup wrap" aria-labelledby="signup-title">
+      <div><p class="eyebrow">Keep in touch</p><h2 id="signup-title">Be part of what's next.</h2><p>Leave your email when our mailing list opens.</p></div>
+      <form id="signup-form">
+        <label for="email">Email address</label>
+        <div class="form-row"><input id="email" name="email" type="email" autocomplete="email" placeholder="you@example.com" required maxlength="254"><button class="button" type="submit">Sign up</button></div>
+        <label class="consent"><input name="consent" type="checkbox" required>I'd like to receive Wellspace updates by email.</label>
+        <p class="form-note">Signups are not open yet. This preview does not save or send your email.</p>
+        <p id="signup-status" role="status" aria-live="polite"></p>
+      </form>
+    </section>
+  </main>
+  <footer class="wrap"><a class="brand" href="#">wellspace<span aria-hidden="true">✳</span></a><p>A space for information. Content coming soon.</p></footer>
+</body>
+</html>
