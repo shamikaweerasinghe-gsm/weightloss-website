@@ -11,8 +11,9 @@ Open index.html in a browser for the designed landing page. Open wireframe.html 
 ## Development tools
 
 Install Node.js LTS (including npm) and Git. The project requires Node.js 22.12.0
-or newer. Wrangler is pinned locally as a development dependency; the website
-itself has no runtime package dependencies.
+or newer. Wrangler and esbuild are pinned as development dependencies. The build
+bundles the phone validator and serves flag assets locally; no external phone
+lookup service is used.
 
 From this project folder:
 
@@ -58,8 +59,15 @@ Topic previews clearly describe forthcoming content.
 The header Sign up button and closing Join CutMyWeight button open a responsive
 signup dialog with first name, last name, country, mobile number, email, birthdate,
 sex, and a required Terms & Conditions agreement. Country choices use ISO country
-codes with browser-native English display names. Phone numbers require an
-international country code; future birthdates and invalid emails are rejected.
+codes with browser-native English display names. Mobile numbers have a separate,
+searchable calling-code dropdown with locally served SVG flags. Changing the
+country selects its calling code; users can choose a different phone country.
+National numbers are validated and normalized with libphonenumber-js, including
+local trunk prefixes. Future birthdates and invalid emails are rejected.
+
+The build bundles the signup module with esbuild and copies country-flag-icons SVGs for
+supported calling countries into dist/assets/flags. `npm test` verifies number
+normalization, shared calling codes, and invalid-number rejection.
 
 The form is explicitly a preview: it does not create accounts, save information,
 send requests, or use browser storage. The Terms & Conditions and Privacy Policy

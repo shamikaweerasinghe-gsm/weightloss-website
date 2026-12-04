@@ -43,3 +43,20 @@ body:has(dialog[open]){overflow:hidden}
 @media(max-width:1000px){.header-inner .signup-trigger{display:inline-flex}}
 @media(max-width:700px){.signup-dialog{width:calc(100% - 24px);max-height:calc(100dvh - 24px);padding:29px 23px}.signup-heading{padding-right:12px}.signup-heading h2{font-size:2rem}.signup-mark{margin-bottom:18px}.signup-grid{gap:17px}.signup-actions{gap:20px}.signup-actions>.button{min-width:0;flex:1}}
 @media(max-width:460px){.signup-grid{grid-template-columns:1fr}.signup-wide{grid-column:auto}.signup-heading .eyebrow{letter-spacing:1px}.signup-actions{flex-direction:column;align-items:stretch;gap:8px}.signup-actions>.button{width:100%}.signup-cancel{text-align:center}}
+.phone-control{display:flex;gap:8px;align-items:stretch}
+.phone-control>input{flex:1;min-width:0}
+.dial-code-button{display:flex;align-items:center;justify-content:center;gap:7px;flex:0 0 104px;min-width:0;padding:10px 9px;border:1px solid #bfcfc1;border-radius:7px;background:#fff;color:var(--ink);font-size:.94rem;line-height:1.4}
+.dial-code-button img,.dial-code-menu img{object-fit:cover;border-radius:2px;flex-shrink:0}
+.dial-chevron{width:7px;height:7px;border-right:1.5px solid currentColor;border-bottom:1.5px solid currentColor;transform:rotate(45deg);margin:0 2px 4px 1px;flex-shrink:0}
+.dial-code-button[aria-expanded="true"]{border-color:var(--green);background:#f0f4e9}
+.dial-code-menu{margin-top:8px;border:1px solid #bfcfc1;border-radius:9px;background:white;overflow:hidden;box-shadow:0 8px 20px #193f3110}
+.dial-code-menu[hidden]{display:none}
+.signup-field .dial-search-label{font-size:.8rem;font-weight:500;margin:12px 12px 6px;color:var(--muted)}
+.signup-field .dial-code-menu>input{width:calc(100% - 24px);margin:0 12px 9px;min-height:42px;font-size:.9rem;padding:9px 10px}
+.dial-code-menu ul{margin:0;padding:5px;max-height:220px;overflow-y:auto;overscroll-behavior:contain;list-style:none}
+.dial-code-menu li{display:flex;gap:10px;align-items:center;min-height:44px;padding:10px 9px;font-size:.875rem;line-height:1.45;cursor:pointer;border-radius:5px}
+.dial-code-menu li:hover,.dial-code-menu li.is-active{background:#edf2e5}
+.dial-code-menu li[aria-selected="true"]{font-weight:700;color:var(--green)}
+.dial-option-prefix{margin-left:auto;white-space:nowrap;color:#52694e}
+.dial-code-menu .dial-empty{font-size:.875rem;margin:8px 12px 14px;color:var(--muted)}
+@media(min-width:701px){.dial-code-button{flex-basis:99px;font-size:.875rem;gap:5px}.dial-code-button img{width:22px;height:17px}}
