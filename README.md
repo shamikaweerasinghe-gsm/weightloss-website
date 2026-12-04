@@ -1,6 +1,6 @@
 # CutMyWeight
 
-Brand: CutMyWeight. Domain: https://cutmyweight.com (domain connection is pending).
+Brand: CutMyWeight. Live domain: https://cutmyweight.com (www is also connected).
 
 A responsive information landing page about weight management and everyday wellbeing.
 
@@ -39,5 +39,18 @@ The source repository is shamikaweerasinghe-gsm/weightloss-website.
 - Published assets: dist/ (landing page, CSS, JavaScript, and hero illustration).
 
 The wireframe and project documentation are kept in the repository, outside the
-published assets. Connect cutmyweight.com in Cloudflare's Worker custom-domain
-settings after the first successful deployment.
+published assets. Both cutmyweight.com and www.cutmyweight.com are connected in
+Cloudflare's Worker custom-domain settings.
+
+## Search indexing
+
+- Canonical homepage: https://cutmyweight.com/.
+- Sitemap: https://cutmyweight.com/sitemap.xml (currently one public page).
+- Crawler instructions: https://cutmyweight.com/robots.txt.
+- The homepage includes search and social metadata, a favicon, and WebSite/WebPage
+  JSON-LD. Content and assets are served without requiring JavaScript to read them.
+- Add only real, published, canonical pages to sitemap.xml. Do not include section
+  fragments, topic preview dialogs, the wireframe, or pages that do not exist.
+- Update lastmod only after a meaningful change to the page.
+- Google Search Console ownership verification and sitemap submission are account
+  operations; these files alone do not prove submission or guarantee indexing.
