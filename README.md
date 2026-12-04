@@ -29,4 +29,15 @@ Google Fonts is optional; system fonts are used if unavailable. No analytics, si
 
 Full articles, dedicated topic pages, and email signup are future work. Topic previews clearly describe forthcoming content. Signup has been deferred and the old form removed. Before adding signup, select an email service and implement consent, privacy information, and unsubscribe handling.
 
-The source is hosted on GitHub. A public website deployment is not configured.
+## Cloudflare deployment
+
+The source repository is shamikaweerasinghe-gsm/weightloss-website.
+
+- Project name: cutmyweight.
+- Build command: node build.mjs.
+- Deploy command: npx wrangler deploy.
+- Published assets: dist/ (landing page, CSS, JavaScript, and hero illustration).
+
+The wireframe and project documentation are kept in the repository, outside the
+published assets. Connect cutmyweight.com in Cloudflare's Worker custom-domain
+settings after the first successful deployment.
