@@ -1,28 +1,30 @@
 # Wellspace
 
-An initial, responsive information website with an email signup interface.
-Wellspace is a working name and all content is starter copy.
+A responsive information landing page about weight management and everyday wellbeing.
 
 ## Preview
 
-Open `index.html` in a modern browser. No installation or build step is required.
+Open index.html in a browser for the designed landing page. Open wireframe.html for the annotated desktop/mobile wireframe and proposed sitemap. No install or build step is required.
+
+## Features
+
+- Green visual identity, responsive hero, and original vector illustrations.
+- Three topic previews in accessible native modal dialogs.
+- Collapsible mobile navigation and expandable FAQs.
+- Separate grayscale wireframe with desktop/mobile controls and a future sitemap.
 
 ## Files
 
-- `index.html`: content, navigation, and accessible signup form.
-- `styles.css`: responsive styles and CSS illustration.
-- `app.js`: signup preview messaging.
+- index.html: landing page.
+- styles.css: responsive landing-page styling.
+- app.js: navigation and topic preview interactions.
+- assets/wellbeing-bowl.svg: original hero illustration.
+- wireframe.html: self-contained layout and sitemap review.
 
-## Signup status
+Google Fonts is optional; system fonts are used if unavailable. No analytics, signup requests, or personal-data storage are included.
 
-The form validates an email address and consent but does not save or transmit data.
-Before launch, connect an email-list service or backend, add a privacy policy and
-unsubscribe handling, and verify successful and failed subscriptions. Do not store
-subscriber information in this repository.
+## Next phase
 
-## Development status
+Full articles, dedicated topic pages, and email signup are future work. Topic previews clearly describe forthcoming content. Signup has been deferred and the old form removed. Before adding signup, select an email service and implement consent, privacy information, and unsubscribe handling.
 
-This is project initialization. Final branding, articles, signup integration, and
-live website hosting are pending. Hosting this code on GitHub does not automatically
-publish the website. This static source can later be deployed to GitHub Pages or
-another static hosting provider.
+The source is hosted on GitHub. A public website deployment is not configured.
