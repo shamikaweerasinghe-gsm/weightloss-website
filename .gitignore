@@ -9,3 +9,4 @@ Thumbs.db
 .vscode/
 .wrangler/
 .dev.vars*
+.npm-cache/

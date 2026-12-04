@@ -6,7 +6,30 @@ A responsive information landing page about weight management and everyday wellb
 
 ## Preview
 
-Open index.html in a browser for the designed landing page. Open wireframe.html for the annotated desktop/mobile wireframe and proposed sitemap. No install or build step is required.
+Open index.html in a browser for the designed landing page. Open wireframe.html for the annotated desktop/mobile wireframe and proposed sitemap. Viewing these files needs no installation.
+
+## Development tools
+
+Install Node.js LTS (including npm) and Git. The project requires Node.js 22.12.0
+or newer. Wrangler is pinned locally as a development dependency; the website
+itself has no runtime package dependencies.
+
+From this project folder:
+
+```text
+npm ci
+npm run check
+npm run build
+npm run dev
+```
+
+On PowerShell installations where script execution is disabled, use `npm.cmd`
+instead of `npm`. No PowerShell policy change is needed.
+
+`npm run dev` starts a local preview using Cloudflare's development runtime.
+`npm run deploy` builds and deploys the website; it requires an authenticated
+Cloudflare CLI session. GitHub deployments use Cloudflare's existing Git
+integration and do not require storing credentials in this repository.
 
 ## Features
 
@@ -54,3 +77,8 @@ Cloudflare's Worker custom-domain settings.
 - Update lastmod only after a meaningful change to the page.
 - Google Search Console ownership verification and sitemap submission are account
   operations; these files alone do not prove submission or guarantee indexing.
+
+Google Search Console domain ownership was verified on December 4, 2026. The
+sitemap was submitted successfully with one discovered page, and homepage
+indexing was requested. Keep the Google verification TXT record in Cloudflare
+DNS. Google's crawl and indexing schedule is independent of website deployment.
