@@ -1,4 +1,6 @@
-# Wellspace
+# CutMyWeight
+
+Brand: CutMyWeight. Domain: https://cutmyweight.com (domain connection is pending).
 
 A responsive information landing page about weight management and everyday wellbeing.
 
