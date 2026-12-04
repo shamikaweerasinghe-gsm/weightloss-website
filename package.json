@@ -9,7 +9,7 @@
   },
   "scripts": {
     "build": "node build.mjs",
-    "check": "node --check app.js && node --check build.mjs",
+    "check": "node --check app.js && node --check signup.js && node --check build.mjs",
     "dev": "npm run build && wrangler dev",
     "preview": "npm run dev",
     "deploy": "npm run build && wrangler deploy"

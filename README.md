@@ -50,7 +50,22 @@ Google Fonts is optional; system fonts are used if unavailable. No analytics, si
 
 ## Next phase
 
-Full articles, dedicated topic pages, and email signup are future work. Topic previews clearly describe forthcoming content. Signup has been deferred and the old form removed. Before adding signup, select an email service and implement consent, privacy information, and unsubscribe handling.
+Full articles, dedicated topic pages, and live registration storage are future work.
+Topic previews clearly describe forthcoming content.
+
+## Signup window
+
+The header Sign up button and closing Join CutMyWeight button open a responsive
+signup dialog with first name, last name, country, mobile number, email, birthdate,
+sex, and a required Terms & Conditions agreement. Country choices use ISO country
+codes with browser-native English display names. Phone numbers require an
+international country code; future birthdates and invalid emails are rejected.
+
+The form is explicitly a preview: it does not create accounts, save information,
+send requests, or use browser storage. The Terms & Conditions and Privacy Policy
+buttons explain that final policies are pending. Before accepting registrations,
+publish those policies and connect an appropriate backend. Email verification and
+login credentials are not part of this form preview.
 
 ## Cloudflare deployment
 
