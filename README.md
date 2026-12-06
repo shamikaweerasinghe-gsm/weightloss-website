@@ -34,7 +34,7 @@ integration and do not require storing credentials in this repository.
 
 ## Features
 
-- Green visual identity, responsive hero, and original vector illustrations.
+- Purple and lavender visual identity, responsive hero, and original vector illustrations.
 - Three topic previews in accessible native modal dialogs.
 - Collapsible mobile navigation and expandable FAQs.
 - Separate grayscale wireframe with desktop/mobile controls and a future sitemap.
