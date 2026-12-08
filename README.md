@@ -112,3 +112,7 @@ Photo by Anastasia Shuraeva on Pexels, downloaded December 8, 2026.
 Source: https://www.pexels.com/photo/man-and-woman-cooking-together-in-the-kitchen-5495059/
 License: https://www.pexels.com/license/ (free website/commercial use; no implied endorsement).
 Locally served asset: assets/couple-cooking.jpg. Subjects are stock models, not customer testimonials.
+
+## AI hero poster and planned welcome video
+
+The current hero uses assets/ai-couple.jpg, generated with the built-in image generation tool. It depicts fictional hosts, not customer testimonials. It replaces the stock photo in the deployed build. The original stock source remains documented above for history. creative/welcome-video-script.txt records the welcome narration and production brief. Video production is pending the HeyGen connection; no video is currently served.

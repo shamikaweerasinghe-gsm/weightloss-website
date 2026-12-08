@@ -1,0 +1,10 @@
+CutMyWeight welcome video - production brief
+
+Status: AI poster ready; talking video awaits HeyGen connection.
+Duration: approximately 12-15 seconds.
+Visual: two fictional AI hosts in a bright kitchen, gentle natural gestures, both faces visible. Preserve original generated identities. No stock models.
+Voice: warm, clear English, natural conversational pacing.
+Script: Welcome to CutMyWeight! Your fresh start begins with everyday food choices. Discover a personalized plan for your next 14 days.
+Subtitles: same wording as narration, high-contrast white on dark translucent background, manually verify timing against final audio.
+Website: muted inline playback, explicit sound control and replay/pause; show poster if reduced motion or video unavailable. No automatic sound.
+Do not imply customers or weight-loss testimonials. No guaranteed weight loss.
