@@ -60,3 +60,6 @@ body:has(dialog[open]){overflow:hidden}
 .dial-option-prefix{margin-left:auto;white-space:nowrap;color:#7a548e}
 .dial-code-menu .dial-empty{font-size:.875rem;margin:8px 12px 14px;color:var(--muted)}
 @media(min-width:701px){.dial-code-button{flex-basis:99px;font-size:.875rem;gap:5px}.dial-code-button img{width:22px;height:17px}}
+
+/* Dietary plan hero */
+.hero-benefits{display:flex;flex-wrap:wrap;gap:8px;list-style:none;padding:0;margin:22px 0 26px}.hero-benefits li{font-size:.76rem;line-height:1.45;font-weight:600;color:#633b87;background:#f0e7f9;border:1px solid #e2d2f0;border-radius:999px;padding:7px 11px}.hero-copy .hero-footnote{max-width:430px;font-size:.78rem;align-items:flex-start}.hero-copy h1{font-size:clamp(3rem,4.8vw,4.2rem)}@media(max-width:700px){.hero-copy h1{font-size:clamp(2.7rem,10vw,3.7rem)}.hero-benefits{margin:18px 0 23px;gap:7px}.hero-benefits li{font-size:.72rem}.hero-actions{flex-wrap:wrap;gap:18px}.hero-copy .hero-footnote{font-size:.75rem}}
