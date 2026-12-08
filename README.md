@@ -105,3 +105,10 @@ Google Search Console domain ownership was verified on December 4, 2026. The
 sitemap was submitted successfully with one discovered page, and homepage
 indexing was requested. Keep the Google verification TXT record in Cloudflare
 DNS. Google's crawl and indexing schedule is independent of website deployment.
+
+## Hero stock photograph
+
+Photo by Anastasia Shuraeva on Pexels, downloaded December 8, 2026.
+Source: https://www.pexels.com/photo/man-and-woman-cooking-together-in-the-kitchen-5495059/
+License: https://www.pexels.com/license/ (free website/commercial use; no implied endorsement).
+Locally served asset: assets/couple-cooking.jpg. Subjects are stock models, not customer testimonials.
