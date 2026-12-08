@@ -13,3 +13,34 @@ const dialog = document.querySelector('#topic-dialog');
 document.querySelectorAll('[data-topic]').forEach(button => { button.addEventListener('click', () => { const topic = topics[button.dataset.topic]; document.querySelector('#dialog-title').textContent = topic.title; document.querySelector('#dialog-description').textContent = topic.description; document.querySelector('#dialog-questions').replaceChildren(...topic.questions.map(question => { const item = document.createElement('li'); item.textContent = question; return item; })); dialog.showModal(); }); });
 document.querySelectorAll('.dialog-close, .dialog-done').forEach(button => button.addEventListener('click', () => dialog.close()));
 document.querySelector('#year').textContent = new Date().getFullYear();
+
+// Play the welcome once in view, muted, while respecting reduced motion.
+const welcomeVideo = document.querySelector('#welcome-video');
+const welcomeSound = document.querySelector('#welcome-sound');
+if (welcomeVideo && welcomeSound) {
+  const syncSound = () => {
+    welcomeSound.textContent = welcomeVideo.muted ? 'Turn sound on' : 'Mute sound';
+    welcomeSound.setAttribute('aria-pressed', String(!welcomeVideo.muted));
+  };
+  welcomeVideo.addEventListener('volumechange', syncSound);
+  welcomeVideo.addEventListener('loadedmetadata', () => {
+    if (welcomeVideo.textTracks[0]) welcomeVideo.textTracks[0].mode = 'showing';
+  });
+  welcomeSound.addEventListener('click', () => {
+    welcomeVideo.muted = !welcomeVideo.muted;
+    if (!welcomeVideo.muted && welcomeVideo.paused) {
+      if (welcomeVideo.ended) welcomeVideo.currentTime = 0;
+      welcomeVideo.play().catch(() => {});
+    }
+    syncSound();
+  });
+  if (!window.matchMedia('(prefers-reduced-motion: reduce)').matches && 'IntersectionObserver' in window) {
+    const welcomeObserver = new IntersectionObserver(entries => {
+      if (entries.some(entry => entry.isIntersecting)) {
+        welcomeVideo.play().catch(() => {});
+        welcomeObserver.disconnect();
+      }
+    }, {threshold: 0.5});
+    welcomeObserver.observe(welcomeVideo);
+  }
+}

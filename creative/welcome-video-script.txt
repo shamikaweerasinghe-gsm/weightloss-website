@@ -1,10 +1,10 @@
-CutMyWeight welcome video - production brief
+CutMyWeight welcome video
 
-Status: AI poster ready; talking video awaits HeyGen connection.
-Duration: approximately 12-15 seconds.
-Visual: two fictional AI hosts in a bright kitchen, gentle natural gestures, both faces visible. Preserve original generated identities. No stock models.
-Voice: warm, clear English, natural conversational pacing.
-Script: Welcome to CutMyWeight! Your fresh start begins with everyday food choices. Discover a personalized plan for your next 14 days.
-Subtitles: same wording as narration, high-contrast white on dark translucent background, manually verify timing against final audio.
-Website: muted inline playback, explicit sound control and replay/pause; show poster if reduced motion or video unavailable. No automatic sound.
-Do not imply customers or weight-loss testimonials. No guaranteed weight loss.
+HeyGen Video 1 job: 803c22f737504e22a63ea37626fb8554
+Status: completed. 15 seconds, 768 x 960, 4:5. Free-plan watermarked output retained.
+Woman: Welcome to CutMyWeight! Your fresh start begins with everyday food choices.
+Man: Discover a personalized plan for your next fourteen days.
+Original AI characters; not customer testimonials.
+Media: assets/welcome-couple.mp4; poster: assets/ai-couple.jpg.
+English website captions: assets/welcome-en.vtt. Phrase timings are approximate, based on the intended script; not word-aligned transcription.
+Playback: muted once in view, manual sound and native pause/replay controls; reduced-motion visitors get manual playback.

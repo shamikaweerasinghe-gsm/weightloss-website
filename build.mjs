@@ -9,7 +9,7 @@ await mkdir(new URL('assets/', output), { recursive: true });
 await mkdir(new URL('assets/flags/', output), { recursive: true });
 await mkdir(new URL('assets/licenses/', output), { recursive: true });
 
-for (const file of ['index.html', 'styles.css', 'app.js', 'assets/wellbeing-bowl.svg', 'assets/ai-couple.jpg', 'favicon.svg', 'robots.txt', 'sitemap.xml', '_headers']) {
+for (const file of ['index.html', 'styles.css', 'app.js', 'assets/wellbeing-bowl.svg', 'assets/ai-couple.jpg', 'assets/welcome-couple.mp4', 'assets/welcome-en.vtt', 'favicon.svg', 'robots.txt', 'sitemap.xml', '_headers']) {
   await copyFile(new URL(file, source), new URL(file, output));
 }
 
